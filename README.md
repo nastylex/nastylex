@@ -24,5 +24,3 @@
 </picture>
 
 <a href="https://github.com/nastylex">GitHub</a> · <a href="https://lakerleslie.codes">Website</a> · <a href="https://x.com/lakerleslie3">X</a>
-
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nastylex">GitSkins</a></sub>
